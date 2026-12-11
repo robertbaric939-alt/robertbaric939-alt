@@ -15,7 +15,7 @@ Computer science student from Croatia, learning frontend development and buildin
 | Project | Description | Tech |
 | --- | --- | --- |
 | [Hold Up](https://github.com/robertbaric939-alt/wait-want-wallet) | Mindful spending app – pause before you buy, decide later and track the money you saved. [Live demo](https://wait-want-wallet.lovable.app) | React, TypeScript, Supabase |
-| [E-commerce Bootstrap](https://github.com/robertbaric939-alt/ecommerce-bootstrap) | Online shop layout built with Bootstrap | HTML, CSS, Bootstrap |
+| [Groovebin](https://github.com/robertbaric939-alt/ecommerce-bootstrap) | Login page for an online vinyl record shop with form validation | HTML, Bootstrap 5 |
 | [Python assignments](https://github.com/robertbaric939-alt/p2-zadaca) | Programming exercises from university | Python |
 
 ## 🌱 Currently working on
